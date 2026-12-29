@@ -19,3 +19,4 @@ function Percentage(Marks, Outof) {
 var Per = 0;
 Per = Percentage(220);
 console.log("Percentage is : " + Per);
+
